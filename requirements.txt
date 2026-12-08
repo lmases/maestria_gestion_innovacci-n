@@ -1,0 +1,12 @@
+# Dependencias principales del asistente de WhatsApp Cloud API (Meta)
+fastapi
+uvicorn[standard]
+requests
+
+# Inteligencia artificial y documentos
+google-genai==2.25.0
+pypdf==6.19.0
+python-dotenv==1.2.4
+
+# Validación de estudiantes con Google Sheets
+gspread
